@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Tabuada\bin\Debug\net10.0-windows\Tabuada.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Tabuada\bin\Debug\net10.0-windows\Tabuada.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Tabuada\bin\Debug\net10.0-windows\Tabuada.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Tabuada\bin\Debug\net10.0-windows\Tabuada.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Tabuada\bin\Debug\net10.0-windows\Tabuada.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Tabuada\obj\Debug\net10.0-windows\Tabuada.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Tabuada\obj\Debug\net10.0-windows\Tabuada.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Tabuada\obj\Debug\net10.0-windows\Tabuada.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Tabuada\obj\Debug\net10.0-windows\Tabuada.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Tabuada\obj\Debug\net10.0-windows\Tabuada.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Tabuada\obj\Debug\net10.0-windows\refint\Tabuada.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Tabuada\obj\Debug\net10.0-windows\Tabuada.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Tabuada\obj\Debug\net10.0-windows\Tabuada.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Tabuada\obj\Debug\net10.0-windows\ref\Tabuada.dll
